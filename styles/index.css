@@ -1,0 +1,52 @@
+.app-screen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1); /* Smooth native-feeling slide */
+}
+
+#screen-1 { transform: translateY(0); }
+#screen-2 { transform: translateY(100%); }
+
+.mobile-app-container.active-payment #screen-1 { transform: translateY(-100%); }
+.mobile-app-container.active-payment #screen-2 { transform: translateY(0); }
+
+.payment-container {
+    align-items: center;
+    padding: 50px;
+}
+
+/* BUTTON STYLING */ 
+.button {
+    width: 90%; 
+    max-width: 350px; 
+    height: 110px; 
+    display: block; 
+    margin: 0 auto 16px auto; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); 
+    transition: transform 0.1s ease, opacity 0.2s ease;
+    cursor: pointer;
+}
+
+.button:active {
+    transform: scale(0.96);
+}
+
+.back-button {
+    width: 25%; 
+    max-width: 75px; 
+    height: 40px; 
+    display: block; 
+    margin: 0 auto 16px auto; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); 
+    transition: transform 0.1s ease, opacity 0.2s ease;
+    cursor: pointer;
+}
